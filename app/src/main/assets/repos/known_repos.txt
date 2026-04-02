@@ -1,0 +1,5 @@
+# Zusaetzliche Repository-URLs (eine pro Zeile). Leerzeilen und Zeilen mit # werden ignoriert.
+# Erlaubt: Kodi addons.xml (HTTPS/HTTP) oder MediaCenter addon_repo.json
+#
+# Beispiele (bei Bedarf auskommentieren oder eigene URLs eintragen):
+# https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml

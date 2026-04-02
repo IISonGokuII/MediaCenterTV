@@ -1,0 +1,13 @@
+{
+  "id": "example.addon",
+  "name": "Beispiel Addon",
+  "version": "1.0.0",
+  "description": "Demonstriert die Addon-API für MediaCenter TV",
+  "author": "MediaCenter",
+  "iconUrl": "https://via.placeholder.com/64",
+  "type": "video",
+  "downloadUrl": "https://example.com/addons/example.zip",
+  "entryScript": "main.js",
+  "isAdult": false,
+  "requires": []
+}

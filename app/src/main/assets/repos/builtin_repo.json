@@ -1,0 +1,38 @@
+{
+  "name": "MediaCenter Built-in",
+  "description": "Schlanke, eingebaute JavaScript-Addons fuer MediaCenter TV",
+  "addons": [
+    {
+      "id": "builtin.demo",
+      "name": "MediaCenter Demo",
+      "version": "1.0.0",
+      "description": "Sofort nutzbares Demo-Addon fuer schnelle Tests ohne Kodi-Overhead.",
+      "author": "MediaCenter",
+      "iconUrl": "",
+      "type": "video",
+      "downloadUrl": "asset://addons/builtin_demo",
+      "entryScript": "main.js",
+      "isAdult": false,
+      "requires": []
+    },
+    {
+      "id": "plugin.video.cumination",
+      "name": "Cumination",
+      "version": "1.1.199-media",
+      "description": "Direkt eingebauter Cumination Light Adapter fuer MediaCenter TV mit Hoster-Auswahl fuer XMovies, SxyPrn und HornySimp, erweitertem SxyPrn-Navigator, mehr Browse-Menues fuer CamCaps, PornHoarder, xVideos und XNXX, verbessertem Performer-Kontext, PornTrex inklusive 4K-Suche, erweitertem Multi-Hoster-Support, gezieltem HTML-/HTTP-Cache, neuen nativen Quellen fuer HornyFap, ThotHD, EroThots und PimpBunny, entschärftem Player-Wechsel fuer TV-Geraete sowie breiterem Cumination- und BTBF-Playback-Fallback.",
+      "author": "MediaCenter",
+      "iconUrl": "https://raw.githubusercontent.com/dobbelina/repository.dobbelina/master/plugin.video.cumination/icon.png",
+      "type": "video",
+      "downloadUrl": "asset://addons/cumination_adapter",
+      "entryScript": "main.js",
+      "isAdult": true,
+      "requires": [],
+      "provides": [
+        "video"
+      ],
+      "runtime": "JAVASCRIPT",
+      "supportLevel": "NATIVE",
+      "supportMessage": "Cumination ist direkt eingebaut und laeuft ohne Kodi-Python-Runtime mit nativen Quellen fuer xVideos, XNXX, BornToBeFuck, SxyPrn, HornySimp, PornTrex, HornyFap, ThotHD und EroThots sowie erweiterten Browse-/Kategorien-/Performer-Pfaden fuer CamCaps, XMoviesForYou, PornHoarder und PimpBunny."
+    }
+  ]
+}

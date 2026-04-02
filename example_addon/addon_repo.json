@@ -1,0 +1,42 @@
+{
+  "name": "MediaCenter Addon Repository",
+  "description": "Offizielle Addon-Sammlung für MediaCenter TV",
+  "addons": [
+    {
+      "id": "example.addon",
+      "name": "Beispiel Addon",
+      "version": "1.0.0",
+      "description": "Demonstriert die Addon-API",
+      "author": "MediaCenter",
+      "iconUrl": "https://via.placeholder.com/64",
+      "type": "video",
+      "downloadUrl": "https://example.com/addons/example.zip",
+      "entryScript": "main.js",
+      "isAdult": false
+    },
+    {
+      "id": "hls.streams",
+      "name": "HLS Live Streams",
+      "version": "1.2.0",
+      "description": "Freie HLS-Livestreams aus aller Welt",
+      "author": "Community",
+      "iconUrl": "https://via.placeholder.com/64",
+      "type": "video",
+      "downloadUrl": "https://example.com/addons/hls_streams.zip",
+      "entryScript": "main.js",
+      "isAdult": false
+    },
+    {
+      "id": "adult.example",
+      "name": "Adult Content Addon",
+      "version": "2.0.0",
+      "description": "Beispiel-Addon für 18+ Inhalte (Platzhalter)",
+      "author": "Community",
+      "iconUrl": "https://via.placeholder.com/64",
+      "type": "video",
+      "downloadUrl": "https://example.com/addons/adult_example.zip",
+      "entryScript": "main.js",
+      "isAdult": true
+    }
+  ]
+}

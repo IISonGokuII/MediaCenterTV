@@ -1,0 +1,13 @@
+{
+  "id": "builtin.demo",
+  "name": "MediaCenter Demo",
+  "version": "1.0.0",
+  "description": "Sofort nutzbares Demo-Addon fuer MediaCenter TV",
+  "author": "MediaCenter",
+  "iconUrl": "",
+  "type": "video",
+  "downloadUrl": "asset://addons/builtin_demo",
+  "entryScript": "main.js",
+  "isAdult": false,
+  "requires": []
+}
